@@ -1,3 +1,6 @@
+import React from "react";
+import "../css/Stats.css";
+
 function Stats() {
   return (
     <section className="stats">

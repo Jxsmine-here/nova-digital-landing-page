@@ -1,3 +1,6 @@
+import React from "react";
+import "../css/Testimonials.css";
+
 function Testimonials() {
   return (
     <section className="testimonials">

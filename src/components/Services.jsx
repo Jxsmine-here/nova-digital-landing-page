@@ -1,4 +1,7 @@
+import React from "react";
+import "../css/Services.css";
 import { FaCode, FaSearch, FaBullhorn } from "react-icons/fa";
+
 
 function Services() {
   return (

@@ -1,0 +1,18 @@
+.stats {
+    display: flex;
+    justify-content: center;
+
+    gap: 80px;
+
+    padding: 100px 10%;
+
+    text-align: center;
+
+    background: #0f172a;
+
+    color: white;
+}
+
+.stats h2 {
+    font-size: 3rem;
+}

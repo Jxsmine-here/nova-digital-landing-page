@@ -1,3 +1,6 @@
+import React from "react";
+import "../css/Hero.css";
+
 function Hero() {
     return (
         <section className="hero">
@@ -6,8 +9,10 @@ function Hero() {
 
                 <h1>
                     Grow Your Business
+                    <br/>
                     <span> Faster Than Ever</span>
                 </h1>
+                
 
                 <p>
                     We create modern websites, powerful marketing campaigns, and digital
@@ -38,9 +43,7 @@ function Hero() {
                     </div>
                 </div>
             </div>
-            <div className="hero-image">
-                <img src="/dashboard.png" alt="Dashboard Preview" />
-            </div>
+            
         </section>
     );
 }
