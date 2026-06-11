@@ -3,7 +3,7 @@ import "../css/Hero.css";
 
 function Hero() {
     return (
-        <section className="hero">
+        <section id="home" className="hero">
             <div className="hero-content">
                 <span className="hero-badge">🚀 Trusted by 500+ Businesses</span>
 

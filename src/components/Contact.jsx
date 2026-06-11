@@ -3,7 +3,7 @@ import "../css/Contact.css";
 
 function Contact() {
   return (
-    <section className="contact">
+    <section id="contact" className="contact">
 
       <h2>Let's Build Something Amazing</h2>
 

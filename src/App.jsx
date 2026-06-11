@@ -25,12 +25,11 @@ function App() {
       <Hero />
       <Services />
       <About />
-      <Stats />
       <Testimonials />
       <Contact />
       <Footer />
     </>
-  )
+  );
 }
 
-export default App
+export default App;
